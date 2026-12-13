@@ -1,7 +1,5 @@
 # Слайды докладов
 
-Светлана Мелешкина — Lead Developer. Канал: [@kot_review](https://t.me/kot_review)
-
 | Дата | Площадка | Доклад | Слайды | Запись / страница |
 |---|---|---|---|---|
 | 2025 | SpbDotNet | Code Review: искусственный интеллект в деле (71 слайд) | [PDF](2025-spbdotnet-code-review-ii-v-dele.pdf) | [YouTube](https://www.youtube.com/watch?v=yx2Y22SmDOQ) |
@@ -23,4 +21,3 @@
 - «Code Review: искусственный интеллект в деле», SpbDotNet: https://www.youtube.com/watch?v=yx2Y22SmDOQ
 - «LLM под капотом. Что может пойти не так», SpbDotNet №119: https://www.youtube.com/watch?v=hQWaAbfFYaY
 
-Ссылки на записи взяты из закреплённого поста канала @kot_review (t.me/kot_review/4).
